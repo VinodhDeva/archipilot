@@ -1,0 +1,5 @@
+.diagrams/
+node_modules/
+.mcp.json
+.claude/
+.DS_Store

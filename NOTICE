@@ -1,0 +1,8 @@
+ArchiPilot MCP
+
+ArchiPilot is an independent implementation. Its schemas, validator,
+renderers and examples were written for this project.
+
+Third-party components:
+- @dagrejs/dagre (MIT) - layered graph layout, used at runtime.
+  https://github.com/dagrejs/dagre
